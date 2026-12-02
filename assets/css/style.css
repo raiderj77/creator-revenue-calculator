@@ -1237,6 +1237,8 @@ section h2:not(.section-title):not(.hero-title) {
   .nav-link.active { color: #ddd6fe; }
   a { color: inherit; }
   .stat-number { color: #c4b5fd; }
+  body section.email-capture > h2.email-capture-heading,
+  body main section.education-section > div.container > h2 { color: #f1f5f9; }
 }
 
 /* Dark Mode — manual toggle via data-theme attribute */
@@ -1264,6 +1266,8 @@ section h2:not(.section-title):not(.hero-title) {
 [data-theme="dark"] .nav-link.active { color: #ddd6fe; }
 [data-theme="dark"] .stat-number { color: #c4b5fd; }
 [data-theme="dark"] a { color: inherit; }
+[data-theme="dark"] body section.email-capture > h2.email-capture-heading,
+[data-theme="dark"] body main section.education-section > div.container > h2 { color: #f1f5f9; }
 [data-theme="dark"] .section-label { color: #ddd6fe; background: rgba(124, 58, 237, 0.2); }
 [data-theme="dark"] .footer-description,
 [data-theme="dark"] .footer-link,
