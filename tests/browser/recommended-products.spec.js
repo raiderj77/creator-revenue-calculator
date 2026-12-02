@@ -135,7 +135,8 @@ test('catalog load is privacy-safe before any outbound link is chosen', async ({
   });
   const page = await context.newPage();
   page.on('request', request => {
-    if (new URL(request.url()).hostname !== '127.0.0.1') externalRequests.push(request.url());
+    // Allowlist: our own self-hosted Umami analytics origin only (Jason ruling, 2026-12-02).
+    if (!['127.0.0.1', 'yfd-umami.vercel.app'].includes(new URL(request.url()).hostname)) externalRequests.push(request.url());
   });
   await page.goto('http://127.0.0.1:4312/recommended-products/');
   await page.waitForLoadState('networkidle');
