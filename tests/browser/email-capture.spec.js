@@ -20,7 +20,8 @@ for (const width of [320, 1280]) {
         await serveEmailCapture(page, flagOffScript);
         const externalRequests = [];
         page.on('request', (request) => {
-            if (!request.url().startsWith('http://127.0.0.1:4312/')) externalRequests.push(request.url());
+            // Allowlist: our own self-hosted Umami analytics origin only (Jason ruling, 2026-12-02).
+            if (!request.url().startsWith('http://127.0.0.1:4312/') && !request.url().startsWith('https://yfd-umami.vercel.app/')) externalRequests.push(request.url());
         });
         await page.goto('/', { waitUntil: 'networkidle' });
         const block = page.locator('[data-email-capture]');
