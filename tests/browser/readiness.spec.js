@@ -12,7 +12,8 @@ test('all maintained routes keep navigation, verification and consent safe', asy
     await context.route('**/*',r=>{
       const u=new URL(r.request().url());
       if(/googletagmanager|google-analytics|googlesyndication|doubleclick/.test(u.hostname))trackers.push(u.hostname);
-      return u.hostname==='127.0.0.1'?r.continue():r.abort();
+      // Allowlist: our own self-hosted Umami analytics origin only (Jason ruling, 2026-12-02).
+      return (u.hostname==='127.0.0.1'||u.origin==='https://yfd-umami.vercel.app')?r.continue():r.abort();
     });
     await page.goto(route);
     await expect(page.locator('meta[name="google-adsense-account"]')).toHaveAttribute('content','ca-pub-7171402107622932');

@@ -17,7 +17,16 @@ const BASE_SITEMAP_URL_COUNT = 22;
 const BASE_REDIRECT_COUNT = 58;
 const CANONICAL_REDIRECT_COUNT = 17;
 
+const BRAND_FILES = new Set([
+  "favicon.ico",
+  "favicon.svg",
+  "favicon-180.png",
+  "favicon-512.png",
+  "logo-mark.svg",
+]);
+
 const CORE_PUBLIC_FILES = [
+  ...BRAND_FILES,
   "404.html",
   "index.html",
   "about.html",
@@ -31,6 +40,7 @@ const CORE_PUBLIC_FILES = [
   "4839d80770efc0e2a0d1233e321b2c43.txt",
   "ae01c4e060cc5f379845f7cdd6fe8d32.txt",
   "d84d23abe820200fa734d1d5e1108593.txt",
+  "45d87009429200682e904422fe9c739e.txt",
   "ads.txt",
   "llms.txt",
   "manifest.json",
@@ -164,8 +174,12 @@ function beehiivEmbedUrl() {
   return url.href;
 }
 
+function publicFileSource(relativePath) {
+  return path.join(ROOT, BRAND_FILES.has(relativePath) ? "public" : "", relativePath);
+}
+
 function publicFileContents(relativePath) {
-  const source = path.join(ROOT, ...relativePath.split("/"));
+  const source = publicFileSource(relativePath);
   if (relativePath !== "assets/js/email-capture.js") return fs.readFileSync(source);
   return fs.readFileSync(source, "utf8").replace(BEEHIIV_EMBED_TOKEN, beehiivEmbedUrl());
 }
@@ -212,7 +226,7 @@ function assertSafeLayout() {
       fail(`Repository-only path cannot enter the public-file allowlist: ${relativePath}`);
     }
 
-    const source = path.resolve(ROOT, ...relativePath.split("/"));
+    const source = publicFileSource(relativePath);
     if (!source.startsWith(`${ROOT}${path.sep}`)) fail(`Public file escapes repository root: ${relativePath}`);
     if (!fs.existsSync(source)) fail(`Allowlisted public file is missing: ${relativePath}`);
     if (!fs.realpathSync(source).startsWith(`${fs.realpathSync(ROOT)}${path.sep}`)) {
