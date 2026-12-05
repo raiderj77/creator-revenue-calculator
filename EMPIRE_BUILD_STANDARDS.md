@@ -491,7 +491,7 @@ Bing powers not just its own search but also **Microsoft Copilot, ChatGPT's Brow
 - **Include `<meta name="keywords">` tag** — Bing still recognizes it as a signal (Google ignores it entirely)
 - **Social media engagement matters** — Bing confirms likes, shares, and engagement on Facebook, X, LinkedIn as ranking factors
 - **Exact-match keywords** in titles, H1, meta descriptions, and URLs carry higher weight on Bing than Google's semantic approach
-- **`Crawl-delay` directive supported** — add `Crawl-delay: 10` for Bingbot in robots.txt (Google ignores it)
+- **`Crawl-delay` directive NOT used** — do not add a Crawl-delay for Bingbot in robots.txt; it throttles Bing discovery and AI indexing (removed per the Dec 5, 2026 crawler ruling; mirrors MindCheck WS1, Dec 3, 2026)
 - **Meta descriptions used more literally** — Bing displays them as-written more often than Google. Write longer, more descriptive meta descriptions.
 - **Domain age** is a stronger trust signal for Bing (3+ year domains advantaged)
 - **.edu and .gov backlinks** carry extra weight on Bing
@@ -760,7 +760,6 @@ Allow: /
 
 User-agent: Bingbot
 Allow: /
-Crawl-delay: 10
 
 # AI search crawlers (ALLOW for visibility in AI answers)
 User-agent: OAI-SearchBot
@@ -790,6 +789,9 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
+User-agent: Meta-WebIndexer
+Allow: /
+
 # AI training crawlers (allow for maximum parametric knowledge)
 User-agent: GPTBot
 Allow: /
@@ -800,11 +802,11 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+User-agent: Meta-ExternalAgent
+Allow: /
+
 # Block aggressive/low-value crawlers
 User-agent: CCBot
-Disallow: /
-
-User-agent: Meta-ExternalAgent
 Disallow: /
 
 User-agent: Bytespider

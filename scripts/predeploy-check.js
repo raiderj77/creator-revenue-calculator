@@ -61,7 +61,7 @@ check("ads.txt", () => {
 });
 
 // ---------------------------------------------------------------------------
-// 2. robots.txt, AI crawlers + Bingbot crawl-delay
+// 2. robots.txt, AI crawlers, Meta allowed, no Bingbot crawl-delay
 // ---------------------------------------------------------------------------
 check("robots.txt", () => {
   const p = resolve(ROOT, "robots.txt");
@@ -76,6 +76,7 @@ check("robots.txt", () => {
     "Applebot-Extended",
     "DuckAssistBot",
     "Amazonbot",
+    "Meta-WebIndexer",
   ];
   for (const crawler of requiredCrawlers) {
     if (content.includes(crawler)) {
@@ -85,7 +86,7 @@ check("robots.txt", () => {
     }
   }
 
-  const blockedCrawlers = ["Bytespider", "Meta-ExternalAgent"];
+  const blockedCrawlers = ["Bytespider"];
   for (const crawler of blockedCrawlers) {
     if (content.includes(crawler)) {
       pass(`${crawler} blocked`);
@@ -94,10 +95,18 @@ check("robots.txt", () => {
     }
   }
 
-  if (/Bingbot[\s\S]*?Crawl-delay:\s*10/i.test(content)) {
-    pass("Bingbot Crawl-delay: 10");
+  // Meta-ExternalAgent allowed per the Dec 5, 2026 crawler ruling (mirrors MindCheck WS1, Dec 3, 2026).
+  if (/User-agent:\s*Meta-ExternalAgent\s*\n\s*Allow:\s*\//.test(content)) {
+    pass("Meta-ExternalAgent allowed");
   } else {
-    fail("Bingbot Crawl-delay: 10 missing");
+    fail("Meta-ExternalAgent not allowed in robots.txt");
+  }
+
+  // Crawl-delay removed per the Dec 5, 2026 crawler ruling: the Bing delay throttles discovery.
+  if (/Crawl-delay/i.test(content)) {
+    fail("Crawl-delay present in robots.txt (removed per Dec 5, 2026 crawler ruling)");
+  } else {
+    pass("No Crawl-delay (removed per Dec 5, 2026 crawler ruling)");
   }
 
   if (content.includes("sitemap.xml")) {
