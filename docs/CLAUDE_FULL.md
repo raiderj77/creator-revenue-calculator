@@ -97,7 +97,7 @@ Rules:
 - SSR/SSG is MANDATORY — Bingbot has very limited JS rendering
 - IndexNow: API route at /api/indexnow, key file in /public, trigger on deploy
 - Store INDEXNOW_API_KEY in Vercel environment variables
-- Crawl-delay: 10 for Bingbot in robots.txt
+- No Crawl-delay for Bingbot in robots.txt (removed per the Dec 5, 2026 crawler ruling; Meta crawlers allowed)
 - Title, H1, meta description must be aligned and consistent
 - Do NOT hide content behind tabs, accordions, or expandable menus
 
