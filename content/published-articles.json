@@ -3,7 +3,7 @@
  "hub": {
   "path": "articles/index.html",
   "canonical": "https://creatorrevenuecalculator.com/articles/",
-  "lastModified": "2026-11-02"
+  "lastModified": "2026-12-05"
  },
  "articles": [
   {
@@ -695,6 +695,251 @@
      "checkedOn": "2026-11-22",
      "claims": [
       "Under the Watch Page Monetization Module, YouTube pays creators a share of net revenue from ads on their public videos, so the calculator's input is a post-share rate."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "how-much-does-youtube-pay-for-1-million-views",
+   "status": "published",
+   "path": "articles/how-much-does-youtube-pay-for-1-million-views/index.html",
+   "canonical": "https://creatorrevenuecalculator.com/articles/how-much-does-youtube-pay-for-1-million-views/",
+   "title": "How Much Does YouTube Pay for 1 Million Views?",
+   "description": "How much YouTube pays for 1 million views: there is no flat rate. The RPM formula, AIR Media-Tech's measured niche medians, Shorts math, and worked examples.",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "reviewedOn": "2026-12-05",
+   "nextReviewOn": "2027-03-05",
+   "primaryQuery": "how much does youtube pay for 1 million views",
+   "opportunity": {
+    "type": "direct_evidence",
+    "evidenceKind": "funnel_observation",
+    "capturedOn": "2026-12-05",
+    "observationCount": 5400,
+    "decision": "The YouTube calculator takes RPM as an input but no page on the site answers the views-to-money question behind the most-searched variant, so a sourced guide beside the calculator owns the family instead of leaving it to competitors.",
+    "evidenceSummary": "The property recorded 0 clicks on 711 impressions for November 26 to December 2, 2026 in Search Console (fleet touch, captured December 4, 2026), and DataForSEO measured 5,400 US searches a month for this exact query on December 5, 2026, with Ahrefs at 5,000 volume and KD 18."
+   },
+   "calculatorPath": "/tools/youtube-ad-revenue/",
+   "downloadPath": "/downloads/creator-revenue-tracker.xlsx",
+   "discoveryPages": [
+    "tools/youtube-ad-revenue/index.html",
+    "articles/how-much-does-tiktok-pay-per-view/index.html"
+   ],
+   "sources": [
+    {
+     "id": "youtube-ad-revenue-analytics",
+     "kind": "primary",
+     "title": "Understand ad revenue analytics",
+     "publisher": "YouTube",
+     "url": "https://support.google.com/youtube/answer/9314357?hl=en",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "RPM is a creator's total revenue after YouTube's revenue share per 1,000 views, including ads, YouTube Premium, channel memberships, and Supers.",
+      "CPM is the cost advertisers pay per 1,000 ad impressions, counted only on monetized playbacks, before YouTube's revenue share."
+     ]
+    },
+    {
+     "id": "youtube-partner-earnings",
+     "kind": "primary",
+     "title": "YouTube partner earnings overview",
+     "publisher": "YouTube",
+     "url": "https://support.google.com/youtube/answer/72902?hl=en",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "Under the Watch Page Monetization Module, YouTube pays creators 55 percent of net revenue from ads displayed or streamed on their public videos."
+     ]
+    },
+    {
+     "id": "youtube-shorts-monetization",
+     "kind": "primary",
+     "title": "YouTube Shorts monetization policies",
+     "publisher": "YouTube",
+     "url": "https://support.google.com/youtube/answer/12504220?hl=en",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "Shorts Feed ad revenue is pooled monthly and allocated to monetizing creators by their share of total engaged views in each country.",
+      "Monetizing creators keep 45 percent of their allocated Creator Pool revenue, whether or not music was used in the Short.",
+      "YouTube's hypothetical worked example allocates a Short with one million engaged views in one country to $900 of the Creator Pool, paying the creator $405."
+     ]
+    },
+    {
+     "id": "air-media-tech-rpm-study",
+     "kind": "secondary",
+     "title": "How Much YouTube Pays per View",
+     "publisher": "Streaming Lens",
+     "url": "https://lens.streaming-radar.com/how-much-does-youtube-pay",
+     "sourceUpdatedOn": "2026-07-01",
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "AIR Media-Tech data across 300 channels and 3,595 channel-months from May 2025 to May 2026 puts the all-niche median RPM at $2.30.",
+      "Niche median RPMs in the same study: Education and Science $10.22, Lifestyle $2.98, Entertainment $2.43, Gadgets and Tech $2.33, Music $2.28, Gaming $2.05, Kids and Teens $0.33.",
+      "The companion Shorts study across 274 channels found Shorts RPM between $0.02 and $1.48, roughly 3 to 14 percent of long-form RPM."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "how-much-does-tiktok-pay-per-view",
+   "status": "published",
+   "path": "articles/how-much-does-tiktok-pay-per-view/index.html",
+   "canonical": "https://creatorrevenuecalculator.com/articles/how-much-does-tiktok-pay-per-view/",
+   "title": "How Much Does TikTok Pay per View?",
+   "description": "How much TikTok pays per view: Creator Rewards pays per 1,000 qualified views, not per view. The eligibility rules, reported RPM ranges, and worked examples.",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "reviewedOn": "2026-12-05",
+   "nextReviewOn": "2027-03-05",
+   "primaryQuery": "how much does tiktok pay per view",
+   "opportunity": {
+    "type": "direct_evidence",
+    "evidenceKind": "funnel_observation",
+    "capturedOn": "2026-12-05",
+    "observationCount": 6600,
+    "decision": "The TikTok calculator needs a sourced answer to the per-view question its users actually ask; TikTok publishes the formula but no rate, so the guide labels every figure reported and routes readers to the calculator for their own RPM.",
+    "evidenceSummary": "The property recorded 0 clicks on 711 impressions for November 26 to December 2, 2026 in Search Console (fleet touch, captured December 4, 2026), and DataForSEO measured 6,600 US searches a month for this exact query on December 5, 2026, with Ahrefs at 4,300 volume and KD 3."
+   },
+   "calculatorPath": "/tools/tiktok-revenue/",
+   "downloadPath": "/downloads/creator-revenue-tracker.xlsx",
+   "discoveryPages": [
+    "tools/tiktok-revenue/index.html",
+    "articles/how-much-do-twitch-streamers-make-per-sub/index.html"
+   ],
+   "sources": [
+    {
+     "id": "tiktok-creator-rewards-program",
+     "kind": "primary",
+     "title": "Creator Rewards Program",
+     "publisher": "TikTok",
+     "url": "https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "Creator Rewards eligibility requires a personal account in good standing, age 18 or older, at least 10,000 followers, and at least 100,000 video views in the last 30 days.",
+      "Qualified views are unique For You feed views excluding fraud, paid promotion, disliked views, views under five seconds, and artificial views.",
+      "Rewards equal qualified views multiplied by RPM once a video passes 1,000 qualified views, with a Standard Reward and an Additional Reward for well-crafted, engaging, or specialized content."
+     ]
+    },
+    {
+     "id": "soundstripe-tiktok-pay-per-view",
+     "kind": "secondary",
+     "title": "How Much Does TikTok Pay Per View in 2026?",
+     "publisher": "Soundstripe",
+     "url": "https://www.soundstripe.com/blogs/how-much-does-tiktok-pay-per-view",
+     "sourceUpdatedOn": "2026-11-19",
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "Commonly reported Creator Rewards results run $0.40 to $1.00 per 1,000 qualified views, trending toward the lower end.",
+      "The retired Creator Fund paid a reported $0.02 to $0.04 per 1,000 views."
+     ]
+    },
+    {
+     "id": "uppbeat-tiktok-analysis",
+     "kind": "secondary",
+     "title": "TikTok Pay Per View: $0.36–$1.04 per 1K Views (2026)",
+     "publisher": "Stack Influence",
+     "url": "https://stackinfluence.com/blog/tiktok-pay-per-view-what-creators-earn-in-2026",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "Uppbeat's June 2026 comparison of disclosed creator results found TikTok pay of $0.36 to $1.04 per 1,000 qualified views.",
+      "The same comparison reports an average near $0.81 per 1,000 qualified views."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "how-much-do-twitch-streamers-make-per-sub",
+   "status": "published",
+   "path": "articles/how-much-do-twitch-streamers-make-per-sub/index.html",
+   "canonical": "https://creatorrevenuecalculator.com/articles/how-much-do-twitch-streamers-make-per-sub/",
+   "title": "How Much Do Twitch Streamers Make per Sub?",
+   "description": "How much Twitch streamers make per sub: the published tier prices, the 50 percent standard share, Plus Program rates, and why net revenue pays less than sticker math.",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "reviewedOn": "2026-12-05",
+   "nextReviewOn": "2027-03-05",
+   "primaryQuery": "how much do twitch streamers make per sub",
+   "opportunity": {
+    "type": "direct_evidence",
+    "evidenceKind": "funnel_observation",
+    "capturedOn": "2026-12-05",
+    "observationCount": 1600,
+    "decision": "Twitch subscription math is fully published, prices and shares alike, yet no page on the site works it end to end; this guide owns the per-sub family with deterministic arithmetic beside the Twitch calculator instead of another estimate.",
+    "evidenceSummary": "The property recorded 0 clicks on 711 impressions for November 26 to December 2, 2026 in Search Console (fleet touch, captured December 4, 2026), and DataForSEO measured 1,600 US searches a month for this exact query on December 5, 2026, with Ahrefs at 1,000 volume and KD 0."
+   },
+   "calculatorPath": "/tools/twitch-revenue/",
+   "downloadPath": "/downloads/creator-revenue-tracker.xlsx",
+   "discoveryPages": [
+    "tools/twitch-revenue/index.html",
+    "articles/how-much-does-youtube-pay-for-1-million-views/index.html"
+   ],
+   "sources": [
+    {
+     "id": "twitch-affiliate-faq",
+     "kind": "primary",
+     "title": "Twitch Affiliate Program FAQ",
+     "publisher": "Twitch",
+     "url": "https://help.twitch.tv/s/article/twitch-affiliate-program-faq?language=en_US",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "The standard Affiliate subscription revenue split is 50/50 between Twitch and the streamer, after applicable deductions."
+     ]
+    },
+    {
+     "id": "twitch-plus-program",
+     "kind": "primary",
+     "title": "Plus Program",
+     "publisher": "Twitch",
+     "url": "https://help.twitch.tv/s/article/plus-program?language=en_US",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "Plus Program Level 1 pays a 60/40 split at 100 Plus Points and Level 2 pays 70/30 at 300 Plus Points, each held for three consecutive months, with qualification lasting 12 months.",
+      "Plus Points come from recurring paid subscriptions only: Tier 1 earns 1 point, Tier 2 earns 2 points, and Tier 3 earns 6 points.",
+      "Gift subscriptions earn no Plus Points but receive the enhanced split once qualified; Prime subscriptions earn no points and do not receive the enhanced split."
+     ]
+    },
+    {
+     "id": "twitch-payout-programs-update",
+     "kind": "primary",
+     "title": "An Update to Several Streamer Payout Programs",
+     "publisher": "Twitch",
+     "url": "https://www.webwire.com/ViewPressRel.asp?aId=316990",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "Twitch removed the US$100K annual cap on the 70/30 premium revenue share, effective immediately in January 2024.",
+      "Prime Gaming subscriptions moved to a fixed rate per country from June 3, 2024."
+     ]
+    },
+    {
+     "id": "creatorpaper-twitch-review",
+     "kind": "secondary",
+     "title": "Twitch review 2026: subs, Bits, ads and the Plus Program",
+     "publisher": "CreatorPaper",
+     "url": "https://creatorpaper.com/platforms/twitch/",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "US subscription prices are $5.99 for Tier 1, $9.99 for Tier 2, and $24.99 for Tier 3.",
+      "The subscription share applies to net revenue after taxes and processing costs that Twitch does not itemize, so sticker-price math is a ceiling.",
+      "Streamers receive 1 cent per Bit, and ads pay 55 percent of net ad revenue at three or more ad minutes per hour."
+     ]
+    },
+    {
+     "id": "streamlabs-plus-program",
+     "kind": "secondary",
+     "title": "What Is the Twitch Plus Program",
+     "publisher": "Streamlabs",
+     "url": "https://streamlabs.com/content-hub/post/what-is-twitch-plus-program",
+     "sourceUpdatedOn": null,
+     "checkedOn": "2026-12-05",
+     "claims": [
+      "The Plus Program explainer confirms the 1, 2, and 6 Plus Points per paid tier and the three-consecutive-months qualification rule."
      ]
     }
    ]
