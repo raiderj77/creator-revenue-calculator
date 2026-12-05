@@ -49,3 +49,6 @@ Creator Revenue Calculator provides a free multi-stream monthly revenue workshee
 
 - [YouTube Partner Program Changes for February 2027](https://creatorrevenuecalculator.com/articles/youtube-partner-program-2027/): Dated official rules and synthetic examples.
 - [Why Does YouTube RPM Increase in Q4?](https://creatorrevenuecalculator.com/articles/why-does-youtube-rpm-increase-in-q4/): Seasonal advertiser demand, CPM-to-RPM math, and synthetic examples.
+- [How Much Does YouTube Pay for 1 Million Views?](https://creatorrevenuecalculator.com/articles/how-much-does-youtube-pay-for-1-million-views/): The RPM formula at three view counts, measured niche medians, and Shorts pool math.
+- [How Much Does TikTok Pay per View?](https://creatorrevenuecalculator.com/articles/how-much-does-tiktok-pay-per-view/): Qualified views, eligibility rules, and reported Creator Rewards ranges.
+- [How Much Do Twitch Streamers Make per Sub?](https://creatorrevenuecalculator.com/articles/how-much-do-twitch-streamers-make-per-sub/): Published tier prices, the standard and Plus Program shares, and the net revenue caveat.
